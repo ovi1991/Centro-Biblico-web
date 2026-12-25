@@ -72,7 +72,7 @@ export default function App() {
   const [sent, setSent] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(false);
-  const enConstruccion = true; // Cambiar a false cuando el sitio esté listo;
+  const enConstruccion = false; // Cambiar a false cuando el sitio esté listo;
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -1352,7 +1352,7 @@ export default function App() {
             <div className="w-full max-w-md mr-auto rounded-lg overflow-hidden shadow-lg mb-4">
               <iframe
                 title="Ubicación Centro Bíblico Marbella"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d400.8303528343767!2d-4.888992982372488!3d36.51448317843857!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd72d900506c0e17%3A0x6f4210155dcb88b4!2sIglesia%20Evang%C3%A9lica%20Centro%20B%C3%ADblico%20Marbella!5e0!3m2!1ses-419!2ses!4v1793882522702!5m2!1ses-419!2ses"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d801.6580318676522!2d-4.889461840795154!3d36.51474129826355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd72d9002a024547%3A0x2cc5054d196b277b!2sIglesia%20Evang%C3%A9lica%20Centro%20B%C3%ADblico%20Marbella!5e0!3m2!1ses-419!2ses!4v1798238424297!5m2!1ses-419!2ses"
                 style={{ border: 0 }}
                 allowFullScreen={true}
                 width="100%"
