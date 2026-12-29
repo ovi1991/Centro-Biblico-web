@@ -9,6 +9,15 @@ const NAV_LINKS = [
 
 const EVENTS = [
   {
+    date: { day: "★", month: "INFO"},
+    title: "¡Comunícate con nosotros!",
+    desc: "Tenemos Discipulados, Reuniones de oración, Reuniones de Jóvenes,Oraciones de intercesión. Contáctanos para conocer las fechas y horarios.",
+    time: "Consultar",
+    tag: "Comunidad"
+  }
+  /*
+  
+  {
     date: { day: "28", month: "SEP" },
     title: "Noche de Alabanza",
     desc: "Una velada de adoración y oración colectiva. Ven con tu familia.",
@@ -35,7 +44,7 @@ const EVENTS = [
     desc: "Celebración familiar con música en vivo, testimonios y la cena del Señor.",
     time: "10:30 h",
     tag: "Culto",
-  },
+  },*/
 ];
 
 const SERVICES = [
@@ -213,18 +222,20 @@ export default function App() {
           style={{ height: "68px" }}
         >
           <div className="flex items-center gap-3">
-            <img
-              src="/logoCentroBiblico.jpeg"
-              alt="Logo Iglesia Cristiana Centro Bíblico de Marbella"
-              style={{
-                width: "48px",
-                height: "48px",
-                borderRadius: "50%",
-                objectFit: "cover",
-                border: "1.5px solid var(--color-gold)",
-                backgroundColor: "#ffffff",
-              }}
-            />
+            <a href="#inicio" style={{ display: "inline-flex", alignItems: "center" }}>
+              <img
+                src="/logoCentroBiblico.jpeg"
+                alt="Logo Iglesia Cristiana Centro Bíblico de Marbella"
+                style={{
+                  width: "48px",
+                  height: "48px",
+                  borderRadius: "50%",
+                  objectFit: "cover",
+                  border: "1.5px solid var(--color-gold)",
+                  backgroundColor: "#ffffff",
+                }}
+              />
+            </a>
             <div>
               <div
                 style={{
@@ -538,9 +549,9 @@ export default function App() {
           }}
         >
           {[
-            { num: "20+", label: "Años sirviendo" },
-            { num: "100+", label: "Familias en comunidad" },
-            { num: "8", label: "Ministerios activos" },
+            { num: "10+", label: "Años sirviendo" },
+            { num: "80+", label: "Familias en comunidad" },
+            { num: "5", label: "Ministerios activos" },
           ].map((s, i) => (
             <div
               key={i}
@@ -648,7 +659,7 @@ export default function App() {
                 marginBottom: "20px",
               }}
             >
-              Desde 1998, La Iglesia Centro Biblico Marbella ha proclamado el
+              Desde + de una decada, La Iglesia Centro Biblico Marbella ha proclamado el
               evangelio de Jesucristo en nuestra ciudad y más allá. Creemos en
               la Biblia como Palabra inspirada de Dios, en la salvación por
               gracia mediante la fe, y en el poder transformador del Espíritu
@@ -725,7 +736,7 @@ export default function App() {
                   color: "var(--color-gold)",
                 }}
               >
-                1998
+                
               </div>
               <div
                 style={{
@@ -736,7 +747,7 @@ export default function App() {
                   marginTop: "2px",
                 }}
               >
-                Fundada en fe
+               Fundada en fe
               </div>
             </div>
           </div>
@@ -1227,14 +1238,20 @@ export default function App() {
                   >
                     🕐
                   </span>
-                  <span
-                    style={{
-                      fontSize: "12px",
-                      color: "var(--color-muted-text)",
-                    }}
-                  >
-                    {ev.time}
-                  </span>
+                  <a href="#contacto"
+                  style={{
+                    fontSize: "12px",
+                    textDecoration: "none",
+                    cursor: "pointer"
+
+                  }}
+                  onMouseEnter={(e) => {
+                  e.currentTarget.style.color = "var(--color-gold)";
+                  }}
+                  onMouseLeave={(e) => {
+                  e.currentTarget.style.color = "var(--color-cream)";
+                  }}
+                  >{ev.time}</a>
                 </div>
               </div>
             ))}
